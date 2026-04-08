@@ -1,0 +1,7 @@
+// Simple Contact Form Alert
+const form = document.getElementById('contactForm');
+form.addEventListener('submit', function(e) {
+  e.preventDefault();
+  alert('Thank you for contacting eadl!');
+  form.reset();
+});
